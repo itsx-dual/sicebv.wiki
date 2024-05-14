@@ -1,24 +1,34 @@
-En esta página, se presenta el diagrama BPMN (Business Process Model and Notation) que describe los procesos de negocio. El diagrama BPMN proporciona una representación visual de cómo se llevan a cabo las actividades dentro de la organización, mostrando los flujos de trabajo, las tareas involucradas y las interacciones entre diferentes procesos.
+Esta página exhibe un diagrama BPMN (Business Process Model and Notation) que detalla los procesos de negocio de la organización. Este diagrama brinda una representación gráfica que muestra cómo se realizan las actividades, los flujos de trabajo, las tareas implicadas y las interacciones entre diferentes procesos dentro de la organización.
 
 ***
 # Contacto inicial
-En el contexto del proyecto, el proceso inicial es el contacto de la persona reportante con la CEBV o con alguna otra dependencia (C4,Fiscalia General del Estado, Secretaria de Seguridad Publica, etc.) para hacer el informe de la persona desaparecida o no localizada.
+En el contexto del proyecto, el proceso inicial es el contacto de la persona reportante con la Comisión Estatal de Búsqueda de Veracruz (CEBV) o con alguna otra dependencia (como C4, Fiscalía General del Estado o Secretaría de Seguridad Pública) para hacer el informe de la persona desaparecida o no localizada.
 
-| Tipo de contacto | Descripción|
+La asignación del personal que realizará la entrevista depende de dos factores:
+
+* Zona de Suceso de la Desaparición: Las áreas que atienden una desaparición son: Célula Norte, Célula Centro, Célula Sur y Larga Data.
+* Tiempo Transcurrido: Si han transcurrido 12 meses desde el hecho de desaparición hasta la fecha actual, Larga Data atenderá este caso.
+
+Las células que atienden tienen asignados municipios específicos, y se encargan de las desapariciones suscitadas en cada uno de sus municipios asignados. 
+Para más detalles de las células que atienden a cada municipio [Aquí](https://docs.google.com/spreadsheets/d/15VJ-cHw_mCJQZw_PbzsCrsO6Gdeh3QsV/edit#gid=1217541206).
+
+## Tipos de Contacto
+Durante el proceso de búsqueda, existen dos tipos de contacto:
+| Tipo | Descripción|
 |------------------|--------------|
-| Contacto directo <img src="https://github.com/untaljnn/Sicebv/assets/150698200/9911e752-1e87-4e29-b894-d363e14d7d88" width="1200" >| Se hace referencia a un contacto directo cuando el primer acercamiento del reportante es directamente con la CEBV y no mediate alguna otra institución |
-| Contacto indirecto <img src="https://github.com/untaljnn/Sicebv/assets/150698200/6d27caa5-398b-4aca-8288-3d9884019179" width="800"> | El contacto indirecto surge cuando el reportante se dirige a alguna otra dependencia para realizar el reporte de desaparición y esta dependencia es la que da aviso a la CEBV del reporte de desaparición |
+| Contacto directo <img src="insertar imagen" width="1200" >|Se refiere a un contacto directo cuando el primer acercamiento del reportante es directamente con la CEBV y no a través de alguna otra institución. |
+| Contacto indirecto <img src="insertar imagen" width="800"> |Surge cuando el reportante se dirige a alguna otra dependencia para realizar el reporte de desaparición, y esta dependencia es la que da aviso a la CEBV del reporte de desaparición. |
 # Entrevista 
-La asignación del personal que va a realizar la entrevista depende de dos factores: la zona en la que se suicito la desaparición y el tiempo que transcurre entre la denuncia y la desaparición.
-Las áreas que atienden una desaparición son: Celula Norte, Celula Centro, Celula Sur y Larga data.
-Las células que atienden tienen asignadas municipios específicos, de los cuales atienden las desapariciones suscitadas en cada uno de sus municipios asignados. Para más detalles [Aquí](https://docs.google.com/spreadsheets/d/15VJ-cHw_mCJQZw_PbzsCrsO6Gdeh3QsV/edit#gid=1217541206).
 
-Si han transcurrido 12 meses del hecho de desaparición, a la fecha actual, larga data atenderá este caso.
+En la captura de la entrevista, solo interactúan el capturista asignado y el reportante. Los datos iniciales proporcionados por el departamento de OGPI al departamento de búsqueda son necesarios para que el capturista pueda contactar al reportante.
 
-En la captura de la entrevista solo interactúan: El capturista asignado y el reportante.
+Durante el contacto con el reportante, es importante explicar el motivo de la llamada. Además, se le da la opción de hacer la información pública o no. Esta decisión es crucial para la elaboración y difusión de los boletines de búsqueda. Una vez aclarado este punto, la entrevista comienza cuando el capturista obtiene los datos de contacto del reportante. Esto es especialmente relevante en caso de que se pierda contacto entre ambas partes y sea necesario restablecer la comunicación.
 
-Los datos iniciales que otorgo el departamento de OGPI a el departamento de búsqueda serán los necesarios para que el capturista pueda contactar con el reportante.
+# Asignación del Folio
 
+La asignación de folio depende del criterio de cada capturista ya que si el reporte no cuenta con la información suficiente no se puede hacer la asignación del folio y pasa a un estado de espera en el cual después de un tiempo ser vuelven a contactar con el reportante para completar la información.
 
+# Creación de boletines
 
+Para la creación de un boletin es importante sabes si la información va a ser 
 
