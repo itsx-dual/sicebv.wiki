@@ -3,8 +3,10 @@ El diagrama de clases es una herramienta fundamental en el desarrollo de softwar
 Clases:
 Las clases son los bloques fundamentales de un sistema. Representan objetos o conceptos del dominio del problema.
 Cada clase tiene atributos (variables) y métodos (funciones) que definen su comportamiento.
+
 Relaciones:
-Las relaciones entre clases se representan mediante líneas que conectan las cajas de las clases.
+Las relaciones entre paquetes se representan mediante líneas que conectan las cajas de las clases.
+
 Algunos tipos comunes de relaciones son:
 Asociación: Indica que una clase utiliza o está relacionada con otra.
 Herencia: Representa una relación “es un” entre una clase base (superclase) y una clase derivada (subclase).
