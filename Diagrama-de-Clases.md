@@ -4,7 +4,11 @@ Cada clase en el diagrama refleja una entidad del sistema SICEBV, mientras que l
 
 Es un componente esencial para entender la funcionalidad del proyecto SICEBV y sirve como guía tanto para desarrolladores como para analistas en el desarrollo y mantenimiento del sistema.
 
-![CEBV - Página 1](https://github.com/user-attachments/assets/c1b44c07-db5a-4632-aa5e-3b9d8918b9be) 
-<a href="https://github.com/user-attachments/assets/c1b44c07-db5a-4632-aa5e-3b9d8918b9be" target="_blank">
-    <img src="https://github.com/user-attachments/assets/c1b44c07-db5a-4632-aa5e-3b9d8918b9be" alt="Diagrama de clases" width="300">
+![CEBV - Página 1](https://github.com/user-attachments/assets/52c8273f-7342-4a14-a3df-23810802edf4)
+
+Da clic en la siguiente imagen para  tener una mejor vista del diagrama.
+
+<a href="https://github.com/user-attachments/assets/52c8273f-7342-4a14-a3df-23810802edf4" target="_blank">
+    <img src="https://github.com/user-attachments/assets/52c8273f-7342-4a14-a3df-23810802edf4" alt="Diagrama de clases" width="300">
 </a>
+
