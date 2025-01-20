@@ -67,6 +67,11 @@ La severidad se evalua mediante la siguiente tabla, esta se pondra en el apartad
 |6|Error que impide la correcta funcionalidad de todo un modulo. __No__ hay manera de evitarlo pero no bloquea el sistema|
 |7|Error que bloquea el sistema|
 
+Este valor se pondra en el campo `Priority` en la seccion de Projects en el issue.
+
+![image](https://github.com/user-attachments/assets/f591cfb1-4221-4ff5-a3b6-31f994a5dbab)
+
+
 # Plantilla recomendada
 Para hacer mas facil la creacion de nuevos issues para los testers, pueden utilizar esta plantilla para iniciar rapidamente a capturar el bug. El titulo debe ser el nombre del issue. Las imagenes pueden ser simplemente arrastradas a GitHub. El nivel de severidad estara definido tambien al momento del registro del issue acerca del bug.
 
